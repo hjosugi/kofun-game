@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "typescript": "5.9.3",
-    "vite": "7.3.7"
+    "vite": "7.3.8"
   },
   "overrides": {
     "nanoid@>=3.0.0 <3.3.18": "3.3.20",
